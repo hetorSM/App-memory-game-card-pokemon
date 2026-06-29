@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Task5MemoryCard</string>
+    <string name="titulo">Memory Game Card</string>
+    <string name="boton">Inicio</string>
+    <string name="contador">Puntos: 0</string>
+    <string name="descricionImagenes">Una foto de internet</string>
+</resources>
